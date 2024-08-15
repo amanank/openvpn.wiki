@@ -20,4 +20,4 @@ Traffic flow from FSD
 * Two connection at FSD 40 and 50 = 90MB total
 * Traffic to web is direct, not through VPN and depending on how much direct web traffic there is, the remaining traffic is available for VPN
 * OVH VPN has 500MB connection which is shared by a1jewellers and vpn
-* A1j has ITS ISP which is 100MB I am assuming it shares the traffic betweed web and vpn 50:50
+* A1j BlueBox ISP has 100MB bandwidth and I am assuming it is shared 50:50 between web and vpn
