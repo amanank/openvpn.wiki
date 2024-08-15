@@ -10,9 +10,9 @@ Stormfiber,WWW,10
 Nayatel,OVH (A1j/VPN),40
 Nayatel,WWW,10
 OVH (A1j/VPN),WWW,250
-OVH (A1j/VPN),ITS,250
-ITS,A1J,50
-ITS,WWW,50
+OVH (A1j/VPN),BlueBox,250
+BlueBox,A1J,50
+BlueBox,WWW,50
 
 ```
 
