@@ -5,12 +5,12 @@ sankey-beta
 %% Source,Target,value
 FSD,Stormfiber,40
 FSD,Nayatel,50
-Stormfiber,OVH (A1j/VPN),30
-Stormfiber,WWW,10
-Nayatel,OVH (A1j/VPN),40
-Nayatel,WWW,10
-OVH (A1j/VPN),WWW,250
-OVH (A1j/VPN),BlueBox,250
+Stormfiber,OVH (A1j/VPN),20
+Stormfiber,WWW,20
+Nayatel,OVH (A1j/VPN),30
+Nayatel,WWW,20
+OVH (A1j/VPN),WWW,450
+OVH (A1j/VPN),BlueBox,50
 BlueBox,A1J,50
 BlueBox,WWW,50
 
